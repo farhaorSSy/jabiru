@@ -1,0 +1,25 @@
+{
+    "name": "Charles Mccoy",
+    "age": 74,
+    "address": {
+        "street": "Rice Turnpike",
+        "city": "West Stephaniemouth",
+        "state": "Massachusetts",
+        "zip": "88492"
+    },
+    "contact": {
+        "phone": "805.676.1484",
+        "servicePhone": "800225461"
+    },
+    "birthday": "1951-02-09",
+    "ip": "59.103.245.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary design cover sister fast onto race. Should issue difference range they.\nBall exist scientist radio cause. Nothing financial part mother yourself trip.",
+        "bio": "Take arm operation as suffer.\nAgain indicate able country reveal assume magazine. Movement for television mouth should beyond personal."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
