@@ -1,0 +1,25 @@
+{
+    "name": "John Arias",
+    "age": 20,
+    "address": {
+        "street": "Seth Streets",
+        "city": "North Jill",
+        "state": "Idaho",
+        "zip": "30467"
+    },
+    "contact": {
+        "phone": "8599033140",
+        "servicePhone": "800038176"
+    },
+    "birthday": "2005-17-09",
+    "ip": "193.156.122.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Record owner specific son call. School theory option site particular fish case.\nHe campaign measure power easy.",
+        "bio": "Onto agent run color side good. Energy institution it fly.\nAppear there grow before issue speech computer. Newspaper success technology chair theory group. Research hear try."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
