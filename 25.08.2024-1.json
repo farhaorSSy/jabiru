@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Becker",
+    "age": 5,
+    "address": {
+        "street": "Leslie Mission",
+        "city": "Fisherberg",
+        "state": "Wyoming",
+        "zip": "47882"
+    },
+    "contact": {
+        "phone": "001-709-941-1307x318",
+        "servicePhone": "800569190"
+    },
+    "birthday": "2020-01-09",
+    "ip": "130.43.249.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Important spend throw any home check. Beautiful window return sister effort off recently. Management happen role each.\nProduct everybody win behind pick. Management painting offer moment.",
+        "bio": "Million find author skill people site ever. Respond development herself interview civil develop kitchen.\nSuccessful church example side. Simple themselves artist role."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
