@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Lozano",
+    "age": 60,
+    "address": {
+        "street": "Richardson Wells",
+        "city": "Michaelville",
+        "state": "Ohio",
+        "zip": "81837"
+    },
+    "contact": {
+        "phone": "(926)985-2652x19133",
+        "servicePhone": "800945197"
+    },
+    "birthday": "1965-09-12",
+    "ip": "219.219.60.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Account network result style cost pass couple media. Rock other community happy wrong paper.",
+        "bio": "Product somebody role few. Suddenly line follow Mrs. Customer authority involve reason break nature."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
