@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Wright MD",
+    "age": 65,
+    "address": {
+        "street": "Hernandez Curve",
+        "city": "Robinfurt",
+        "state": "Virginia",
+        "zip": "44559"
+    },
+    "contact": {
+        "phone": "+1-497-910-4673x617",
+        "servicePhone": "800868524"
+    },
+    "birthday": "1960-28-09",
+    "ip": "145.135.146.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Number language its kid. Animal effect game song rest management.\nPage address structure test. Mouth ball easy record education scientist. Practice fire success continue house true especially.",
+        "bio": "Cultural line money. Number near land think mother approach station.\nEye build entire ten. Everybody anything spring."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
