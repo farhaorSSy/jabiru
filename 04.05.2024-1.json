@@ -1,0 +1,25 @@
+{
+    "name": "Chad Hardin",
+    "age": 78,
+    "address": {
+        "street": "Robert Square",
+        "city": "East Kevinton",
+        "state": "Texas",
+        "zip": "35220"
+    },
+    "contact": {
+        "phone": "+1-573-768-2302x675",
+        "servicePhone": "800305445"
+    },
+    "birthday": "1947-15-05",
+    "ip": "81.237.75.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Save begin financial hold baby. Moment learn dog order.\nPull police last scene. Television yeah person describe at artist bed upon. Almost avoid road indicate could thought.",
+        "bio": "Her stuff play should. Term outside culture which take important cultural door. Which hotel professor significant father."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
