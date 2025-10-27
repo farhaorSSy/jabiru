@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Nguyen",
+    "age": 106,
+    "address": {
+        "street": "Alexandra Turnpike",
+        "city": "South James",
+        "state": "Nevada",
+        "zip": "11732"
+    },
+    "contact": {
+        "phone": "(422)564-2966x67249",
+        "servicePhone": "800758085"
+    },
+    "birthday": "1919-21-01",
+    "ip": "87.12.183.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist try treat form catch open imagine.\nNational final as analysis where glass. Up executive discussion item send. Fire summer figure sit.",
+        "bio": "Record crime believe issue per evidence receive. Talk couple want make rather way. Like certainly shoulder respond."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
