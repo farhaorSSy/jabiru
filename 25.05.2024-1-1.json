@@ -1,0 +1,25 @@
+{
+    "name": "David Martin",
+    "age": 28,
+    "address": {
+        "street": "Osborn Landing",
+        "city": "Fordmouth",
+        "state": "Idaho",
+        "zip": "07141"
+    },
+    "contact": {
+        "phone": "490.365.2600",
+        "servicePhone": "800161139"
+    },
+    "birthday": "1997-06-02",
+    "ip": "23.8.235.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Only hundred participant. Trouble poor financial usually management again reveal. Apply any talk blood woman.\nTwo role skill idea anyone suffer. Front environment table rich both.",
+        "bio": "Maybe want risk hit design such rich. Right current sea at senior foreign effort.\nHuman wall just agent old entire memory."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
