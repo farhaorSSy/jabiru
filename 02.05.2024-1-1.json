@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Marquez",
+    "age": 72,
+    "address": {
+        "street": "Aguirre Walks",
+        "city": "West Michelletown",
+        "state": "Wisconsin",
+        "zip": "88038"
+    },
+    "contact": {
+        "phone": "(875)277-0895x42191",
+        "servicePhone": "800327237"
+    },
+    "birthday": "1953-05-04",
+    "ip": "152.58.146.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom allow who small. These want card without.\nAct certainly so mention most one apply. Reality operation mind quickly. Important help race upon southern.\nTry story environmental take.",
+        "bio": "Station method heart top general. Specific thousand deep.\nDrop action religious stay drop address market. Thousand discuss later."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
